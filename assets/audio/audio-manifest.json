@@ -1,0 +1,197 @@
+{
+  "version": "1.2.0",
+  "bpm": 128,
+  "loopBars": 16,
+  "loopSec": 30.0,
+  "format": "ogg-opus",
+  "bgm": {
+    "bgm_t1": {
+      "url": "/assets/audio/bgm_t1.ogg",
+      "bytes": 448510,
+      "durationSec": 30.0,
+      "rmsDbfs": -16.01
+    },
+    "bgm_t2": {
+      "url": "/assets/audio/bgm_t2.ogg",
+      "bytes": 473219,
+      "durationSec": 30.0,
+      "rmsDbfs": -17.73
+    },
+    "bgm_t3": {
+      "url": "/assets/audio/bgm_t3.ogg",
+      "bytes": 416939,
+      "durationSec": 30.0,
+      "rmsDbfs": -18.01
+    },
+    "bgm_t4": {
+      "url": "/assets/audio/bgm_t4.ogg",
+      "bytes": 444159,
+      "durationSec": 30.0,
+      "rmsDbfs": -18.28
+    },
+    "bgm_t5": {
+      "url": "/assets/audio/bgm_t5.ogg",
+      "bytes": 408341,
+      "durationSec": 30.0,
+      "rmsDbfs": -17.63
+    },
+    "bgm_agi_guitar": {
+      "url": "/assets/audio/bgm_agi_guitar.ogg",
+      "bytes": 496602,
+      "durationSec": 30.0,
+      "rmsDbfs": -19.14
+    },
+    "bgm_t6": {
+      "url": "/assets/audio/bgm_t6.ogg",
+      "bytes": 373775,
+      "durationSec": 30.0,
+      "rmsDbfs": -17.45
+    },
+    "bgm_overtime_pulse": {
+      "url": "/assets/audio/bgm_overtime_pulse.ogg",
+      "bytes": 370649,
+      "durationSec": 30.0,
+      "rmsDbfs": -13.9
+    }
+  },
+  "sfx": {
+    "acid_splash": {
+      "url": "/assets/audio/sfx/acid_splash.ogg",
+      "bytes": 4656,
+      "durationSec": 0.5,
+      "rmsDbfs": -17.55
+    },
+    "blood_splat": {
+      "url": "/assets/audio/sfx/blood_splat.ogg",
+      "bytes": 2801,
+      "durationSec": 0.28,
+      "rmsDbfs": -18.48
+    },
+    "brainrot_ding": {
+      "url": "/assets/audio/sfx/brainrot_ding.ogg",
+      "bytes": 9656,
+      "durationSec": 0.65,
+      "rmsDbfs": -21.87
+    },
+    "calculus_beam": {
+      "url": "/assets/audio/sfx/calculus_beam.ogg",
+      "bytes": 14651,
+      "durationSec": 1.1,
+      "rmsDbfs": -20.48
+    },
+    "camera_shutter": {
+      "url": "/assets/audio/sfx/camera_shutter.ogg",
+      "bytes": 4356,
+      "durationSec": 0.36,
+      "rmsDbfs": -23.19
+    },
+    "chronicle_stamp": {
+      "url": "/assets/audio/sfx/chronicle_stamp.ogg",
+      "bytes": 6277,
+      "durationSec": 0.85,
+      "rmsDbfs": -19.98
+    },
+    "coin_pop": {
+      "url": "/assets/audio/sfx/coin_pop.ogg",
+      "bytes": 6385,
+      "durationSec": 0.38,
+      "rmsDbfs": -19.89
+    },
+    "ddos_zap": {
+      "url": "/assets/audio/sfx/ddos_zap.ogg",
+      "bytes": 6304,
+      "durationSec": 0.42,
+      "rmsDbfs": -16.1
+    },
+    "dragon_fire": {
+      "url": "/assets/audio/sfx/dragon_fire.ogg",
+      "bytes": 6716,
+      "durationSec": 0.75,
+      "rmsDbfs": -17.12
+    },
+    "evolve_fanfare": {
+      "url": "/assets/audio/sfx/evolve_fanfare.ogg",
+      "bytes": 18923,
+      "durationSec": 1.9,
+      "rmsDbfs": -21.1
+    },
+    "foil_2d_flatten": {
+      "url": "/assets/audio/sfx/foil_2d_flatten.ogg",
+      "bytes": 10469,
+      "durationSec": 0.95,
+      "rmsDbfs": -17.13
+    },
+    "gpu_laser": {
+      "url": "/assets/audio/sfx/gpu_laser.ogg",
+      "bytes": 4831,
+      "durationSec": 0.55,
+      "rmsDbfs": -16.48
+    },
+    "hit_melee": {
+      "url": "/assets/audio/sfx/hit_melee.ogg",
+      "bytes": 2070,
+      "durationSec": 0.22,
+      "rmsDbfs": -17.2
+    },
+    "meteor_impact": {
+      "url": "/assets/audio/sfx/meteor_impact.ogg",
+      "bytes": 9406,
+      "durationSec": 1.2,
+      "rmsDbfs": -16.63
+    },
+    "meteor_warning": {
+      "url": "/assets/audio/sfx/meteor_warning.ogg",
+      "bytes": 10314,
+      "durationSec": 1.15,
+      "rmsDbfs": -14.89
+    },
+    "model_iterate": {
+      "url": "/assets/audio/sfx/model_iterate.ogg",
+      "bytes": 15730,
+      "durationSec": 1.4,
+      "rmsDbfs": -20.49
+    },
+    "money_brrr": {
+      "url": "/assets/audio/sfx/money_brrr.ogg",
+      "bytes": 6239,
+      "durationSec": 0.45,
+      "rmsDbfs": -24.68
+    },
+    "phone_shatter": {
+      "url": "/assets/audio/sfx/phone_shatter.ogg",
+      "bytes": 3721,
+      "durationSec": 0.42,
+      "rmsDbfs": -19.68
+    },
+    "refused_shield": {
+      "url": "/assets/audio/sfx/refused_shield.ogg",
+      "bytes": 10889,
+      "durationSec": 0.95,
+      "rmsDbfs": -22.82
+    },
+    "rocket_explode": {
+      "url": "/assets/audio/sfx/rocket_explode.ogg",
+      "bytes": 8118,
+      "durationSec": 1.1,
+      "rmsDbfs": -17.84
+    },
+    "train_whistle": {
+      "url": "/assets/audio/sfx/train_whistle.ogg",
+      "bytes": 13022,
+      "durationSec": 1.1,
+      "rmsDbfs": -18.75
+    },
+    "turret_build": {
+      "url": "/assets/audio/sfx/turret_build.ogg",
+      "bytes": 4066,
+      "durationSec": 0.38,
+      "rmsDbfs": -19.1
+    },
+    "ui_click": {
+      "url": "/assets/audio/sfx/ui_click.ogg",
+      "bytes": 1775,
+      "durationSec": 0.11,
+      "rmsDbfs": -23.44
+    }
+  }
+}

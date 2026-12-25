@@ -1,0 +1,1289 @@
+{
+  "version": "1.2.0",
+  "mode": "production",
+  "atlases": {
+    "era_t1a": {
+      "urlHigh": "/assets/prod/era_t1a_high.webp",
+      "urlLow": "/assets/prod/era_t1a_low.webp",
+      "width": 272,
+      "height": 694
+    },
+    "era_t1b": {
+      "urlHigh": "/assets/prod/era_t1b_high.webp",
+      "urlLow": "/assets/prod/era_t1b_low.webp",
+      "width": 258,
+      "height": 716
+    },
+    "era_t1c": {
+      "urlHigh": "/assets/prod/era_t1c_high.webp",
+      "urlLow": "/assets/prod/era_t1c_low.webp",
+      "width": 248,
+      "height": 778
+    },
+    "era_t2a": {
+      "urlHigh": "/assets/prod/era_t2a_high.webp",
+      "urlLow": "/assets/prod/era_t2a_low.webp",
+      "width": 250,
+      "height": 884
+    },
+    "era_t2b": {
+      "urlHigh": "/assets/prod/era_t2b_high.webp",
+      "urlLow": "/assets/prod/era_t2b_low.webp",
+      "width": 426,
+      "height": 474
+    },
+    "era_t2c": {
+      "urlHigh": "/assets/prod/era_t2c_high.webp",
+      "urlLow": "/assets/prod/era_t2c_low.webp",
+      "width": 248,
+      "height": 876
+    },
+    "era_t3a": {
+      "urlHigh": "/assets/prod/era_t3a_high.webp",
+      "urlLow": "/assets/prod/era_t3a_low.webp",
+      "width": 248,
+      "height": 858
+    },
+    "era_t3b": {
+      "urlHigh": "/assets/prod/era_t3b_high.webp",
+      "urlLow": "/assets/prod/era_t3b_low.webp",
+      "width": 248,
+      "height": 898
+    },
+    "era_t3c": {
+      "urlHigh": "/assets/prod/era_t3c_high.webp",
+      "urlLow": "/assets/prod/era_t3c_low.webp",
+      "width": 248,
+      "height": 834
+    },
+    "era_t4a": {
+      "urlHigh": "/assets/prod/era_t4a_high.webp",
+      "urlLow": "/assets/prod/era_t4a_low.webp",
+      "width": 258,
+      "height": 834
+    },
+    "era_t4b": {
+      "urlHigh": "/assets/prod/era_t4b_high.webp",
+      "urlLow": "/assets/prod/era_t4b_low.webp",
+      "width": 266,
+      "height": 892
+    },
+    "era_t4c": {
+      "urlHigh": "/assets/prod/era_t4c_high.webp",
+      "urlLow": "/assets/prod/era_t4c_low.webp",
+      "width": 252,
+      "height": 804
+    },
+    "era_t5a": {
+      "urlHigh": "/assets/prod/era_t5a_high.webp",
+      "urlLow": "/assets/prod/era_t5a_low.webp",
+      "width": 302,
+      "height": 846
+    },
+    "era_t5b": {
+      "urlHigh": "/assets/prod/era_t5b_high.webp",
+      "urlLow": "/assets/prod/era_t5b_low.webp",
+      "width": 268,
+      "height": 912
+    },
+    "era_t5c": {
+      "urlHigh": "/assets/prod/era_t5c_high.webp",
+      "urlLow": "/assets/prod/era_t5c_low.webp",
+      "width": 248,
+      "height": 852
+    },
+    "era_t6a": {
+      "urlHigh": "/assets/prod/era_t6a_high.webp",
+      "urlLow": "/assets/prod/era_t6a_low.webp",
+      "width": 256,
+      "height": 942
+    },
+    "era_t6b": {
+      "urlHigh": "/assets/prod/era_t6b_high.webp",
+      "urlLow": "/assets/prod/era_t6b_low.webp",
+      "width": 242,
+      "height": 1082
+    },
+    "era_t6c": {
+      "urlHigh": "/assets/prod/era_t6c_high.webp",
+      "urlLow": "/assets/prod/era_t6c_low.webp",
+      "width": 254,
+      "height": 862
+    }
+  },
+  "sprites": {
+    "base_t1a": {
+      "atlas": "era_t1a",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 324,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t1a_2": {
+      "atlas": "era_t1a",
+      "x": 4,
+      "y": 336,
+      "w": 134,
+      "h": 120,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t1a_1": {
+      "atlas": "era_t1a",
+      "x": 146,
+      "y": 336,
+      "w": 98,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "turret_t1a_2": {
+      "atlas": "era_t1a",
+      "x": 4,
+      "y": 464,
+      "w": 98,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t1a_4": {
+      "atlas": "era_t1a",
+      "x": 110,
+      "y": 464,
+      "w": 152,
+      "h": 110,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t1a_3": {
+      "atlas": "era_t1a",
+      "x": 4,
+      "y": 584,
+      "w": 144,
+      "h": 106,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t1a_1": {
+      "atlas": "era_t1a",
+      "x": 156,
+      "y": 584,
+      "w": 112,
+      "h": 82,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "base_t1b": {
+      "atlas": "era_t1b",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 238,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t1b_4": {
+      "atlas": "era_t1b",
+      "x": 4,
+      "y": 250,
+      "w": 204,
+      "h": 140,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t1b_3": {
+      "atlas": "era_t1b",
+      "x": 4,
+      "y": 398,
+      "w": 136,
+      "h": 114,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t1b_1": {
+      "atlas": "era_t1b",
+      "x": 148,
+      "y": 398,
+      "w": 106,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "turret_t1b_2": {
+      "atlas": "era_t1b",
+      "x": 4,
+      "y": 520,
+      "w": 86,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t1b_2": {
+      "atlas": "era_t1b",
+      "x": 98,
+      "y": 520,
+      "w": 152,
+      "h": 88,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t1b_1": {
+      "atlas": "era_t1b",
+      "x": 4,
+      "y": 640,
+      "w": 120,
+      "h": 72,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "base_t1c": {
+      "atlas": "era_t1c",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 300,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t1c_4": {
+      "atlas": "era_t1c",
+      "x": 4,
+      "y": 312,
+      "w": 180,
+      "h": 122,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t1c_3": {
+      "atlas": "era_t1c",
+      "x": 4,
+      "y": 442,
+      "w": 132,
+      "h": 116,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t1c_1": {
+      "atlas": "era_t1c",
+      "x": 4,
+      "y": 566,
+      "w": 112,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t1c_2": {
+      "atlas": "era_t1c",
+      "x": 124,
+      "y": 566,
+      "w": 110,
+      "h": 108,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t1c_2": {
+      "atlas": "era_t1c",
+      "x": 4,
+      "y": 686,
+      "w": 112,
+      "h": 88,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t1c_1": {
+      "atlas": "era_t1c",
+      "x": 124,
+      "y": 686,
+      "w": 112,
+      "h": 82,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "base_t2a": {
+      "atlas": "era_t2a",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 310,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t2a_4": {
+      "atlas": "era_t2a",
+      "x": 4,
+      "y": 322,
+      "w": 182,
+      "h": 176,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t2a_3": {
+      "atlas": "era_t2a",
+      "x": 4,
+      "y": 506,
+      "w": 118,
+      "h": 128,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t2a_2": {
+      "atlas": "era_t2a",
+      "x": 4,
+      "y": 642,
+      "w": 132,
+      "h": 118,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t2a_1": {
+      "atlas": "era_t2a",
+      "x": 144,
+      "y": 642,
+      "w": 102,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "turret_t2a_2": {
+      "atlas": "era_t2a",
+      "x": 4,
+      "y": 768,
+      "w": 86,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t2a_1": {
+      "atlas": "era_t2a",
+      "x": 98,
+      "y": 768,
+      "w": 98,
+      "h": 100,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "base_t2b": {
+      "atlas": "era_t2b",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 228,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t2b_4": {
+      "atlas": "era_t2b",
+      "x": 252,
+      "y": 4,
+      "w": 170,
+      "h": 176,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t2b_2": {
+      "atlas": "era_t2b",
+      "x": 4,
+      "y": 240,
+      "w": 132,
+      "h": 118,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t2b_3": {
+      "atlas": "era_t2b",
+      "x": 144,
+      "y": 240,
+      "w": 164,
+      "h": 114,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t2b_2": {
+      "atlas": "era_t2b",
+      "x": 316,
+      "y": 240,
+      "w": 84,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t2b_1": {
+      "atlas": "era_t2b",
+      "x": 4,
+      "y": 366,
+      "w": 78,
+      "h": 104,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t2b_1": {
+      "atlas": "era_t2b",
+      "x": 90,
+      "y": 366,
+      "w": 112,
+      "h": 88,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "base_t2c": {
+      "atlas": "era_t2c",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 302,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t2c_4": {
+      "atlas": "era_t2c",
+      "x": 4,
+      "y": 314,
+      "w": 176,
+      "h": 172,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t2c_3": {
+      "atlas": "era_t2c",
+      "x": 4,
+      "y": 494,
+      "w": 140,
+      "h": 128,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t2c_2": {
+      "atlas": "era_t2c",
+      "x": 4,
+      "y": 630,
+      "w": 104,
+      "h": 122,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t2c_1": {
+      "atlas": "era_t2c",
+      "x": 116,
+      "y": 630,
+      "w": 124,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t2c_1": {
+      "atlas": "era_t2c",
+      "x": 4,
+      "y": 760,
+      "w": 106,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "turret_t2c_2": {
+      "atlas": "era_t2c",
+      "x": 118,
+      "y": 760,
+      "w": 96,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "base_t3a": {
+      "atlas": "era_t3a",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 298,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t3a_4": {
+      "atlas": "era_t3a",
+      "x": 4,
+      "y": 310,
+      "w": 184,
+      "h": 164,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t3a_3": {
+      "atlas": "era_t3a",
+      "x": 4,
+      "y": 482,
+      "w": 120,
+      "h": 128,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t3a_2": {
+      "atlas": "era_t3a",
+      "x": 4,
+      "y": 618,
+      "w": 114,
+      "h": 116,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t3a_1": {
+      "atlas": "era_t3a",
+      "x": 126,
+      "y": 618,
+      "w": 106,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t3a_1": {
+      "atlas": "era_t3a",
+      "x": 4,
+      "y": 742,
+      "w": 104,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "turret_t3a_2": {
+      "atlas": "era_t3a",
+      "x": 116,
+      "y": 742,
+      "w": 104,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "base_t3b": {
+      "atlas": "era_t3b",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 310,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t3b_4": {
+      "atlas": "era_t3b",
+      "x": 4,
+      "y": 322,
+      "w": 162,
+      "h": 180,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t3b_3": {
+      "atlas": "era_t3b",
+      "x": 4,
+      "y": 510,
+      "w": 126,
+      "h": 132,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t3b_2": {
+      "atlas": "era_t3b",
+      "x": 4,
+      "y": 650,
+      "w": 124,
+      "h": 124,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t3b_1": {
+      "atlas": "era_t3b",
+      "x": 136,
+      "y": 650,
+      "w": 106,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "turret_t3b_2": {
+      "atlas": "era_t3b",
+      "x": 4,
+      "y": 782,
+      "w": 94,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t3b_1": {
+      "atlas": "era_t3b",
+      "x": 106,
+      "y": 782,
+      "w": 100,
+      "h": 108,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "base_t3c": {
+      "atlas": "era_t3c",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 298,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t3c_4": {
+      "atlas": "era_t3c",
+      "x": 4,
+      "y": 310,
+      "w": 190,
+      "h": 176,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t3c_2": {
+      "atlas": "era_t3c",
+      "x": 4,
+      "y": 494,
+      "w": 120,
+      "h": 120,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t3c_3": {
+      "atlas": "era_t3c",
+      "x": 132,
+      "y": 494,
+      "w": 108,
+      "h": 116,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t3c_2": {
+      "atlas": "era_t3c",
+      "x": 4,
+      "y": 622,
+      "w": 94,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t3c_1": {
+      "atlas": "era_t3c",
+      "x": 106,
+      "y": 622,
+      "w": 120,
+      "h": 108,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t3c_1": {
+      "atlas": "era_t3c",
+      "x": 4,
+      "y": 742,
+      "w": 112,
+      "h": 88,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "base_t4a": {
+      "atlas": "era_t4a",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 304,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t4a_4": {
+      "atlas": "era_t4a",
+      "x": 4,
+      "y": 316,
+      "w": 204,
+      "h": 156,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t4a_2": {
+      "atlas": "era_t4a",
+      "x": 4,
+      "y": 480,
+      "w": 136,
+      "h": 136,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t4a_3": {
+      "atlas": "era_t4a",
+      "x": 148,
+      "y": 480,
+      "w": 106,
+      "h": 124,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t4a_1": {
+      "atlas": "era_t4a",
+      "x": 4,
+      "y": 624,
+      "w": 118,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t4a_1": {
+      "atlas": "era_t4a",
+      "x": 130,
+      "y": 624,
+      "w": 112,
+      "h": 108,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "turret_t4a_2": {
+      "atlas": "era_t4a",
+      "x": 4,
+      "y": 744,
+      "w": 112,
+      "h": 86,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "base_t4b": {
+      "atlas": "era_t4b",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 326,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t4b_4": {
+      "atlas": "era_t4b",
+      "x": 4,
+      "y": 338,
+      "w": 200,
+      "h": 158,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t4b_3": {
+      "atlas": "era_t4b",
+      "x": 4,
+      "y": 504,
+      "w": 166,
+      "h": 132,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t4b_2": {
+      "atlas": "era_t4b",
+      "x": 4,
+      "y": 644,
+      "w": 138,
+      "h": 124,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t4b_2": {
+      "atlas": "era_t4b",
+      "x": 150,
+      "y": 644,
+      "w": 112,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t4b_1": {
+      "atlas": "era_t4b",
+      "x": 4,
+      "y": 776,
+      "w": 100,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t4b_1": {
+      "atlas": "era_t4b",
+      "x": 112,
+      "y": 776,
+      "w": 80,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "base_t4c": {
+      "atlas": "era_t4c",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 276,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t4c_3": {
+      "atlas": "era_t4c",
+      "x": 4,
+      "y": 288,
+      "w": 152,
+      "h": 136,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t4c_4": {
+      "atlas": "era_t4c",
+      "x": 4,
+      "y": 432,
+      "w": 196,
+      "h": 120,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t4c_2": {
+      "atlas": "era_t4c",
+      "x": 4,
+      "y": 560,
+      "w": 132,
+      "h": 120,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t4c_2": {
+      "atlas": "era_t4c",
+      "x": 144,
+      "y": 560,
+      "w": 104,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t4c_1": {
+      "atlas": "era_t4c",
+      "x": 4,
+      "y": 688,
+      "w": 88,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t4c_1": {
+      "atlas": "era_t4c",
+      "x": 100,
+      "y": 688,
+      "w": 112,
+      "h": 102,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "base_t5a": {
+      "atlas": "era_t5a",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 350,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t5a_5": {
+      "atlas": "era_t5a",
+      "x": 4,
+      "y": 362,
+      "w": 176,
+      "h": 184,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t5a_3": {
+      "atlas": "era_t5a",
+      "x": 188,
+      "y": 362,
+      "w": 106,
+      "h": 172,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t5a_2": {
+      "atlas": "era_t5a",
+      "x": 4,
+      "y": 554,
+      "w": 152,
+      "h": 168,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t5a_4": {
+      "atlas": "era_t5a",
+      "x": 164,
+      "y": 554,
+      "w": 134,
+      "h": 144,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t5a_2": {
+      "atlas": "era_t5a",
+      "x": 4,
+      "y": 730,
+      "w": 86,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t5a_1": {
+      "atlas": "era_t5a",
+      "x": 98,
+      "y": 730,
+      "w": 74,
+      "h": 108,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t5a_1": {
+      "atlas": "era_t5a",
+      "x": 180,
+      "y": 730,
+      "w": 112,
+      "h": 104,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "base_t5b": {
+      "atlas": "era_t5b",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 326,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t5b_4": {
+      "atlas": "era_t5b",
+      "x": 4,
+      "y": 338,
+      "w": 194,
+      "h": 180,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t5b_2": {
+      "atlas": "era_t5b",
+      "x": 4,
+      "y": 526,
+      "w": 126,
+      "h": 136,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t5b_3": {
+      "atlas": "era_t5b",
+      "x": 4,
+      "y": 670,
+      "w": 144,
+      "h": 126,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t5b_2": {
+      "atlas": "era_t5b",
+      "x": 156,
+      "y": 670,
+      "w": 108,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "turret_t5b_1": {
+      "atlas": "era_t5b",
+      "x": 4,
+      "y": 804,
+      "w": 112,
+      "h": 104,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t5b_1": {
+      "atlas": "era_t5b",
+      "x": 124,
+      "y": 804,
+      "w": 112,
+      "h": 94,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "base_t5c": {
+      "atlas": "era_t5c",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 294,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t5c_4": {
+      "atlas": "era_t5c",
+      "x": 4,
+      "y": 306,
+      "w": 172,
+      "h": 176,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t5c_3": {
+      "atlas": "era_t5c",
+      "x": 4,
+      "y": 490,
+      "w": 108,
+      "h": 128,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t5c_1": {
+      "atlas": "era_t5c",
+      "x": 120,
+      "y": 490,
+      "w": 106,
+      "h": 116,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t5c_2": {
+      "atlas": "era_t5c",
+      "x": 4,
+      "y": 626,
+      "w": 102,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "turret_t5c_1": {
+      "atlas": "era_t5c",
+      "x": 114,
+      "y": 626,
+      "w": 112,
+      "h": 108,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t5c_2": {
+      "atlas": "era_t5c",
+      "x": 4,
+      "y": 746,
+      "w": 144,
+      "h": 102,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "base_t6a": {
+      "atlas": "era_t6a",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 332,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t6a_4": {
+      "atlas": "era_t6a",
+      "x": 4,
+      "y": 344,
+      "w": 188,
+      "h": 184,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t6a_3": {
+      "atlas": "era_t6a",
+      "x": 4,
+      "y": 536,
+      "w": 152,
+      "h": 164,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t6a_2": {
+      "atlas": "era_t6a",
+      "x": 4,
+      "y": 708,
+      "w": 136,
+      "h": 118,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t6a_2": {
+      "atlas": "era_t6a",
+      "x": 148,
+      "y": 708,
+      "w": 104,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "turret_t6a_1": {
+      "atlas": "era_t6a",
+      "x": 4,
+      "y": 834,
+      "w": 112,
+      "h": 104,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t6a_1": {
+      "atlas": "era_t6a",
+      "x": 124,
+      "y": 834,
+      "w": 100,
+      "h": 84,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "base_t6b": {
+      "atlas": "era_t6b",
+      "x": 4,
+      "y": 4,
+      "w": 234,
+      "h": 360,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t6b_4": {
+      "atlas": "era_t6b",
+      "x": 4,
+      "y": 372,
+      "w": 194,
+      "h": 192,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t6b_2": {
+      "atlas": "era_t6b",
+      "x": 4,
+      "y": 572,
+      "w": 144,
+      "h": 140,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t6b_3": {
+      "atlas": "era_t6b",
+      "x": 4,
+      "y": 720,
+      "w": 152,
+      "h": 128,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t6b_2": {
+      "atlas": "era_t6b",
+      "x": 4,
+      "y": 856,
+      "w": 104,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t6b_1": {
+      "atlas": "era_t6b",
+      "x": 116,
+      "y": 856,
+      "w": 74,
+      "h": 110,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t6b_1": {
+      "atlas": "era_t6b",
+      "x": 4,
+      "y": 976,
+      "w": 112,
+      "h": 102,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "base_t6c": {
+      "atlas": "era_t6c",
+      "x": 4,
+      "y": 4,
+      "w": 240,
+      "h": 306,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t6c_4": {
+      "atlas": "era_t6c",
+      "x": 4,
+      "y": 318,
+      "w": 188,
+      "h": 184,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t6c_3": {
+      "atlas": "era_t6c",
+      "x": 4,
+      "y": 510,
+      "w": 152,
+      "h": 126,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t6c_1": {
+      "atlas": "era_t6c",
+      "x": 4,
+      "y": 644,
+      "w": 102,
+      "h": 112,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    },
+    "unit_t6c_2": {
+      "atlas": "era_t6c",
+      "x": 114,
+      "y": 644,
+      "w": 136,
+      "h": 98,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "unit_t6c_1": {
+      "atlas": "era_t6c",
+      "x": 4,
+      "y": 764,
+      "w": 112,
+      "h": 94,
+      "anchorX": 0.5,
+      "anchorY": 1.0
+    },
+    "turret_t6c_2": {
+      "atlas": "era_t6c",
+      "x": 124,
+      "y": 764,
+      "w": 112,
+      "h": 90,
+      "anchorX": 0.5,
+      "anchorY": 0.5
+    }
+  },
+  "backdrops": {
+    "t1a": "/assets/prod/bg_t1a.webp",
+    "t1b": "/assets/prod/bg_t1b.webp",
+    "t1c": "/assets/prod/bg_t1c.webp",
+    "t2a": "/assets/prod/bg_t2a.webp",
+    "t2b": "/assets/prod/bg_t2b.webp",
+    "t2c": "/assets/prod/bg_t2c.webp",
+    "t3a": "/assets/prod/bg_t3a.webp",
+    "t3b": "/assets/prod/bg_t3b.webp",
+    "t3c": "/assets/prod/bg_t3c.webp",
+    "t4a": "/assets/prod/bg_t4a.webp",
+    "t4b": "/assets/prod/bg_t4b.webp",
+    "t4c": "/assets/prod/bg_t4c.webp",
+    "t5a": "/assets/prod/bg_t5a.webp",
+    "t5b": "/assets/prod/bg_t5b.webp",
+    "t5c": "/assets/prod/bg_t5c.webp",
+    "t6a": "/assets/prod/bg_t6a.webp",
+    "t6b": "/assets/prod/bg_t6b.webp",
+    "t6c": "/assets/prod/bg_t6c.webp"
+  },
+  "chronicleScenes": {
+    "scene_brainrot_dino": "/assets/prod/scene_brainrot_dino.webp",
+    "scene_pyramid_ai_cult": "/assets/prod/scene_pyramid_ai_cult.webp",
+    "scene_2d_foil_flat": "/assets/prod/scene_2d_foil_flat.webp",
+    "scene_wallstreet_crash": "/assets/prod/scene_wallstreet_crash.webp",
+    "scene_meteor_extinction": "/assets/prod/scene_meteor_extinction.webp",
+    "scene_terracotta_plague": "/assets/prod/scene_terracotta_plague.webp",
+    "scene_agi_overdrive": "/assets/prod/scene_agi_overdrive.webp",
+    "scene_heat_death_chaos": "/assets/prod/scene_heat_death_chaos.webp"
+  }
+}
