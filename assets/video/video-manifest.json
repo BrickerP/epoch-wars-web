@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "format": "mp4-h264",
+  "videos": {
+    "lobby_clash_loop": {
+      "url": "/assets/video/lobby_clash_loop.mp4",
+      "posterUrl": "/assets/video/lobby_clash_loop.webp",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6.0,
+      "bytes": 1400736
+    },
+    "scene_meteor_extinction": {
+      "url": "/assets/video/scene_meteor_extinction.mp4",
+      "posterUrl": "/assets/video/scene_meteor_extinction.webp",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6.0,
+      "bytes": 1458360
+    },
+    "scene_agi_overdrive": {
+      "url": "/assets/video/scene_agi_overdrive.mp4",
+      "posterUrl": "/assets/video/scene_agi_overdrive.webp",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6.0,
+      "bytes": 1328939
+    },
+    "scene_2d_foil_flat": {
+      "url": "/assets/video/scene_2d_foil_flat.mp4",
+      "posterUrl": "/assets/video/scene_2d_foil_flat.webp",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6.0,
+      "bytes": 1518176
+    },
+    "scene_heat_death_chaos": {
+      "url": "/assets/video/scene_heat_death_chaos.mp4",
+      "posterUrl": "/assets/video/scene_heat_death_chaos.webp",
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "durationSec": 6.0,
+      "bytes": 1517239
+    }
+  }
+}
