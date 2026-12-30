@@ -1,5 +1,5 @@
-/* Epoch Wars v3.2.0 — Service Worker (Cache-First media/atlases, Network-First manifest & HTML) */
-const CACHE_NAME = 'epoch-wars-v3.2.0';
+/* Epoch Wars v4.0.0 — Service Worker (Cache-First media/atlases, Network-First manifest & HTML) */
+const CACHE_NAME = 'epoch-wars-v4.0.0';
 const CACHE_PREFIX = 'epoch-wars-';
 
 self.addEventListener('install', (event) => {
